@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary/editor files
+*.tmp.*
+*.swp
+*.bak
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local development tools
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated maps / local outputs
+*.html
+
+# Audit/export folders
+*_audit/
+*_audit.zip

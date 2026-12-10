@@ -1,0 +1,9 @@
+streamlit>=1.40,<2
+osmnx>=2.0,<3
+networkx>=3.4,<4
+folium>=0.18,<1
+streamlit-folium>=0.24,<1
+geopy>=2.4,<3
+numpy>=2.0,<3
+scipy>=1.13,<2
+pytest>=8,<9
